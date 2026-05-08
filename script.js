@@ -6,14 +6,17 @@ function hitung(){
 
   if(v == ""){
     v = i * r;
+    document.getElementById("v").value = v;
   }
 
   else if(i == ""){
     i = v / r;
+    document.getElementById("i").value = i;
   }
 
   else if(r == ""){
     r = v / i;
+    document.getElementById("r").value = r;
   }
 
   else{
